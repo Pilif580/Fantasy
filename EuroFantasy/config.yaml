@@ -1,0 +1,22 @@
+round: 1
+salary_cap: 109.6
+team_limit: 10      # coach counts toward this; 4 is safer than 3
+
+slots:
+  G: 4
+  F: 4
+  C: 2
+  COACH: 1     # <-- new
+
+scoring:
+  pts: 1.0
+  reb: 1.2
+  ast: 1.5
+  stl: 3.0
+  blk: 3.0
+  tov: -1.0
+
+minutes_ewma_alpha: 0.6
+min_games_for_ewma: 2
+use_fpt_as_projection: true
+
